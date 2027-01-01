@@ -1,0 +1,700 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (c) 2027 Bolle - https://github.com/Bolle1987 -->
+<!-- simplewall: Copyright (c) 2016-2026 Henry++ -->
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="src">
+      <UniqueIdentifier>{B1E1DF4D-58C9-5E7F-842C-2FBE227E5E8C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\app">
+      <UniqueIdentifier>{C14F1B63-2907-5BF7-8EC5-27EA559DE0CA}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\core">
+      <UniqueIdentifier>{92BE3416-79CD-51FC-8B8C-0B47EE3B488E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\lib">
+      <UniqueIdentifier>{A102CD01-CCB5-55A0-9937-B656D28DE765}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\lib\nt">
+      <UniqueIdentifier>{80010A43-28CA-5F76-856D-F547A832EB52}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\res">
+      <UniqueIdentifier>{92CF5085-D79A-52B2-8F29-47DDFAA9D5F9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\ui">
+      <UniqueIdentifier>{614EC97C-6425-50AB-A220-46DB132CAF6E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\ui\editor">
+      <UniqueIdentifier>{B091EC0B-C04A-5B41-925B-213D9CEB1F8F}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\ui\options">
+      <UniqueIdentifier>{B7DD3814-330B-5728-B8EA-D6D2541F4359}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\ui\theme">
+      <UniqueIdentifier>{A7012D89-4788-56F5-BF54-6BE82A7F180C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\wfp">
+      <UniqueIdentifier>{60BD945C-6997-515F-8399-96AC01A58AA5}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\app\app_frame.c">
+      <Filter>src\app</Filter>
+    </ClCompile>
+    <ClCompile Include="src\app\autorun.c">
+      <Filter>src\app</Filter>
+    </ClCompile>
+    <ClCompile Include="src\app\crash.c">
+      <Filter>src\app</Filter>
+    </ClCompile>
+    <ClCompile Include="src\app\crashdump.c">
+      <Filter>src\app</Filter>
+    </ClCompile>
+    <ClCompile Include="src\app\instance.c">
+      <Filter>src\app</Filter>
+    </ClCompile>
+    <ClCompile Include="src\app\main.c">
+      <Filter>src\app</Filter>
+    </ClCompile>
+    <ClCompile Include="src\app\messagebox.c">
+      <Filter>src\app</Filter>
+    </ClCompile>
+    <ClCompile Include="src\app\skipuac.c">
+      <Filter>src\app</Filter>
+    </ClCompile>
+    <ClCompile Include="src\core\appinfo.c">
+      <Filter>src\core</Filter>
+    </ClCompile>
+    <ClCompile Include="src\core\apptimer.c">
+      <Filter>src\core</Filter>
+    </ClCompile>
+    <ClCompile Include="src\core\autorule.c">
+      <Filter>src\core</Filter>
+    </ClCompile>
+    <ClCompile Include="src\core\blocklist.c">
+      <Filter>src\core</Filter>
+    </ClCompile>
+    <ClCompile Include="src\core\datalocation.c">
+      <Filter>src\core</Filter>
+    </ClCompile>
+    <ClCompile Include="src\core\events.c">
+      <Filter>src\core</Filter>
+    </ClCompile>
+    <ClCompile Include="src\core\filemonitor.c">
+      <Filter>src\core</Filter>
+    </ClCompile>
+    <ClCompile Include="src\core\filtersoff.c">
+      <Filter>src\core</Filter>
+    </ClCompile>
+    <ClCompile Include="src\core\logfile.c">
+      <Filter>src\core</Filter>
+    </ClCompile>
+    <ClCompile Include="src\core\netaddr.c">
+      <Filter>src\core</Filter>
+    </ClCompile>
+    <ClCompile Include="src\core\packages.c">
+      <Filter>src\core</Filter>
+    </ClCompile>
+    <ClCompile Include="src\core\portnames.c">
+      <Filter>src\core</Filter>
+    </ClCompile>
+    <ClCompile Include="src\core\ruleparse.c">
+      <Filter>src\core</Filter>
+    </ClCompile>
+    <ClCompile Include="src\core\rules_xml.c">
+      <Filter>src\core</Filter>
+    </ClCompile>
+    <ClCompile Include="src\core\rulesfile.c">
+      <Filter>src\core</Filter>
+    </ClCompile>
+    <ClCompile Include="src\core\updatecheck.c">
+      <Filter>src\core</Filter>
+    </ClCompile>
+    <ClCompile Include="src\core\updatesignature.c">
+      <Filter>src\core</Filter>
+    </ClCompile>
+    <ClCompile Include="src\core\uwp.c">
+      <Filter>src\core</Filter>
+    </ClCompile>
+    <ClCompile Include="src\core\verify.c">
+      <Filter>src\core</Filter>
+    </ClCompile>
+    <ClCompile Include="src\core\zone.c">
+      <Filter>src\core</Filter>
+    </ClCompile>
+    <ClCompile Include="src\lib\rapp.c">
+      <Filter>src\lib</Filter>
+    </ClCompile>
+    <ClCompile Include="src\lib\rconfig.c">
+      <Filter>src\lib</Filter>
+    </ClCompile>
+    <ClCompile Include="src\lib\rcrypt.c">
+      <Filter>src\lib</Filter>
+    </ClCompile>
+    <ClCompile Include="src\lib\rctrl.c">
+      <Filter>src\lib</Filter>
+    </ClCompile>
+    <ClCompile Include="src\lib\rdc.c">
+      <Filter>src\lib</Filter>
+    </ClCompile>
+    <ClCompile Include="src\lib\rfiledialog.c">
+      <Filter>src\lib</Filter>
+    </ClCompile>
+    <ClCompile Include="src\lib\rformat.c">
+      <Filter>src\lib</Filter>
+    </ClCompile>
+    <ClCompile Include="src\lib\rfs.c">
+      <Filter>src\lib</Filter>
+    </ClCompile>
+    <ClCompile Include="src\lib\rimagelist.c">
+      <Filter>src\lib</Filter>
+    </ClCompile>
+    <ClCompile Include="src\lib\rinet.c">
+      <Filter>src\lib</Filter>
+    </ClCompile>
+    <ClCompile Include="src\lib\rini.c">
+      <Filter>src\lib</Filter>
+    </ClCompile>
+    <ClCompile Include="src\lib\rlayout.c">
+      <Filter>src\lib</Filter>
+    </ClCompile>
+    <ClCompile Include="src\lib\rlistview.c">
+      <Filter>src\lib</Filter>
+    </ClCompile>
+    <ClCompile Include="src\lib\rlocale.c">
+      <Filter>src\lib</Filter>
+    </ClCompile>
+    <ClCompile Include="src\lib\rlock.c">
+      <Filter>src\lib</Filter>
+    </ClCompile>
+    <ClCompile Include="src\lib\rlog.c">
+      <Filter>src\lib</Filter>
+    </ClCompile>
+    <ClCompile Include="src\lib\rmath.c">
+      <Filter>src\lib</Filter>
+    </ClCompile>
+    <ClCompile Include="src\lib\rmem.c">
+      <Filter>src\lib</Filter>
+    </ClCompile>
+    <ClCompile Include="src\lib\rmenu.c">
+      <Filter>src\lib</Filter>
+    </ClCompile>
+    <ClCompile Include="src\lib\rmsg.c">
+      <Filter>src\lib</Filter>
+    </ClCompile>
+    <ClCompile Include="src\lib\robj.c">
+      <Filter>src\lib</Filter>
+    </ClCompile>
+    <ClCompile Include="src\lib\routine.c">
+      <Filter>src\lib</Filter>
+    </ClCompile>
+    <ClCompile Include="src\lib\rpath.c">
+      <Filter>src\lib</Filter>
+    </ClCompile>
+    <ClCompile Include="src\lib\rreg.c">
+      <Filter>src\lib</Filter>
+    </ClCompile>
+    <ClCompile Include="src\lib\rres.c">
+      <Filter>src\lib</Filter>
+    </ClCompile>
+    <ClCompile Include="src\lib\rsafepath.c">
+      <Filter>src\lib</Filter>
+    </ClCompile>
+    <ClCompile Include="src\lib\rshell.c">
+      <Filter>src\lib</Filter>
+    </ClCompile>
+    <ClCompile Include="src\lib\rstr.c">
+      <Filter>src\lib</Filter>
+    </ClCompile>
+    <ClCompile Include="src\lib\rsys.c">
+      <Filter>src\lib</Filter>
+    </ClCompile>
+    <ClCompile Include="src\lib\rtab.c">
+      <Filter>src\lib</Filter>
+    </ClCompile>
+    <ClCompile Include="src\lib\rtime.c">
+      <Filter>src\lib</Filter>
+    </ClCompile>
+    <ClCompile Include="src\lib\rtimer.c">
+      <Filter>src\lib</Filter>
+    </ClCompile>
+    <ClCompile Include="src\lib\rtoolbar.c">
+      <Filter>src\lib</Filter>
+    </ClCompile>
+    <ClCompile Include="src\lib\rtray.c">
+      <Filter>src\lib</Filter>
+    </ClCompile>
+    <ClCompile Include="src\lib\rtreeview.c">
+      <Filter>src\lib</Filter>
+    </ClCompile>
+    <ClCompile Include="src\lib\rwnd.c">
+      <Filter>src\lib</Filter>
+    </ClCompile>
+    <ClCompile Include="src\lib\rxml.c">
+      <Filter>src\lib</Filter>
+    </ClCompile>
+    <ClCompile Include="src\res\resource_strings.c">
+      <Filter>src\res</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\about.c">
+      <Filter>src\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\colors.c">
+      <Filter>src\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\commands.c">
+      <Filter>src\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\config.c">
+      <Filter>src\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\ctrlhelpers.c">
+      <Filter>src\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\editor\autoruleui.c">
+      <Filter>src\ui\editor</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\editor\editor.c">
+      <Filter>src\ui\editor</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\help.c">
+      <Filter>src\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\icons.c">
+      <Filter>src\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\imagelists.c">
+      <Filter>src\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\listsort.c">
+      <Filter>src\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\listwidth.c">
+      <Filter>src\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\listview.c">
+      <Filter>src\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\listview_text.c">
+      <Filter>src\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\lockdown.c">
+      <Filter>src\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\logview.c">
+      <Filter>src\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\mainwnd.c">
+      <Filter>src\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\menus.c">
+      <Filter>src\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\netmon.c">
+      <Filter>src\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\notification_sound.c">
+      <Filter>src\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\notifications.c">
+      <Filter>src\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\options\options.c">
+      <Filter>src\ui\options</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\options\options_blocklist.c">
+      <Filter>src\ui\options</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\options\options_frame.c">
+      <Filter>src\ui\options</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\options\options_general.c">
+      <Filter>src\ui\options</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\options\options_interface.c">
+      <Filter>src\ui\options</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\options\options_logging.c">
+      <Filter>src\ui\options</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\options\options_notifications.c">
+      <Filter>src\ui\options</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\options\options_protocols.c">
+      <Filter>src\ui\options</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\options\options_rules.c">
+      <Filter>src\ui\options</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\options\options_scroll.c">
+      <Filter>src\ui\options</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\options\options_search.c">
+      <Filter>src\ui\options</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\options\options_security.c">
+      <Filter>src\ui\options</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\options\resetall.c">
+      <Filter>src\ui\options</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\remoteguard.c">
+      <Filter>src\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\search.c">
+      <Filter>src\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\searchservice.c">
+      <Filter>src\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\session.c">
+      <Filter>src\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\shortcuts.c">
+      <Filter>src\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\tabs.c">
+      <Filter>src\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\theme\theme.c">
+      <Filter>src\ui\theme</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\theme\theme_controls.c">
+      <Filter>src\ui\theme</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\theme\theme_options.c">
+      <Filter>src\ui\theme</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\theme\theme_segments.c">
+      <Filter>src\ui\theme</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\theme\theme_tabs.c">
+      <Filter>src\ui\theme</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\theme\theme_taskdialog.c">
+      <Filter>src\ui\theme</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\theme\theme_toolbar.c">
+      <Filter>src\ui\theme</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\toolbar.c">
+      <Filter>src\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\tooltips.c">
+      <Filter>src\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\trial.c">
+      <Filter>src\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\trusted.c">
+      <Filter>src\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\updates.c">
+      <Filter>src\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\userrules.c">
+      <Filter>src\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\workitems.c">
+      <Filter>src\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\wfp\acl.c">
+      <Filter>src\wfp</Filter>
+    </ClCompile>
+    <ClCompile Include="src\wfp\layers.c">
+      <Filter>src\wfp</Filter>
+    </ClCompile>
+    <ClCompile Include="src\wfp\netevents.c">
+      <Filter>src\wfp</Filter>
+    </ClCompile>
+    <ClCompile Include="src\wfp\filter_delete.c">
+      <Filter>src\wfp</Filter>
+    </ClCompile>
+    <ClCompile Include="src\wfp\wfp.c">
+      <Filter>src\wfp</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\app.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="src\app\app_frame.h">
+      <Filter>src\app</Filter>
+    </ClInclude>
+    <ClInclude Include="src\app\autorun.h">
+      <Filter>src\app</Filter>
+    </ClInclude>
+    <ClInclude Include="src\app\crash.h">
+      <Filter>src\app</Filter>
+    </ClInclude>
+    <ClInclude Include="src\app\crashdump.h">
+      <Filter>src\app</Filter>
+    </ClInclude>
+    <ClInclude Include="src\app\instance.h">
+      <Filter>src\app</Filter>
+    </ClInclude>
+    <ClInclude Include="src\app\main.h">
+      <Filter>src\app</Filter>
+    </ClInclude>
+    <ClInclude Include="src\app\messagebox.h">
+      <Filter>src\app</Filter>
+    </ClInclude>
+    <ClInclude Include="src\app\messages.h">
+      <Filter>src\app</Filter>
+    </ClInclude>
+    <ClInclude Include="src\app\skipuac.h">
+      <Filter>src\app</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\appinfo.h">
+      <Filter>src\core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\apptimer.h">
+      <Filter>src\core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\autorule.h">
+      <Filter>src\core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\blocklist.h">
+      <Filter>src\core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\config_keys.h">
+      <Filter>src\core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\datalocation.h">
+      <Filter>src\core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\events.h">
+      <Filter>src\core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\filemonitor.h">
+      <Filter>src\core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\filtersoff.h">
+      <Filter>src\core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\logfile.h">
+      <Filter>src\core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\model.h">
+      <Filter>src\core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\netaddr.h">
+      <Filter>src\core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\packages.h">
+      <Filter>src\core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\portnames.h">
+      <Filter>src\core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\ruleparse.h">
+      <Filter>src\core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\rules_xml.h">
+      <Filter>src\core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\rulesfile.h">
+      <Filter>src\core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\updatecheck.h">
+      <Filter>src\core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\state.h">
+      <Filter>src\core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\uwp.h">
+      <Filter>src\core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\verify.h">
+      <Filter>src\core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\zone.h">
+      <Filter>src\core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\lib\nt\ntapi.h">
+      <Filter>src\lib\nt</Filter>
+    </ClInclude>
+    <ClInclude Include="src\lib\nt\ntrtl.h">
+      <Filter>src\lib\nt</Filter>
+    </ClInclude>
+    <ClInclude Include="src\lib\rapp.h">
+      <Filter>src\lib</Filter>
+    </ClInclude>
+    <ClInclude Include="src\lib\routine.h">
+      <Filter>src\lib</Filter>
+    </ClInclude>
+    <ClInclude Include="src\lib\rtypes.h">
+      <Filter>src\lib</Filter>
+    </ClInclude>
+    <ClInclude Include="src\res\resource.h">
+      <Filter>src\res</Filter>
+    </ClInclude>
+    <ClInclude Include="src\res\resource_strings.h">
+      <Filter>src\res</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\about.h">
+      <Filter>src\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\colors.h">
+      <Filter>src\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\commands.h">
+      <Filter>src\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\config.h">
+      <Filter>src\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\ctrlhelpers.h">
+      <Filter>src\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\editor\autoruleui.h">
+      <Filter>src\ui\editor</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\editor\editor.h">
+      <Filter>src\ui\editor</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\editor\row_batch.h">
+      <Filter>src\ui\editor</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\help.h">
+      <Filter>src\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\icons.h">
+      <Filter>src\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\imagelists.h">
+      <Filter>src\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\listsort.h">
+      <Filter>src\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\listwidth.h">
+      <Filter>src\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\listview.h">
+      <Filter>src\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\listview_text.h">
+      <Filter>src\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\lockdown.h">
+      <Filter>src\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\logview.h">
+      <Filter>src\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\mainwnd.h">
+      <Filter>src\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\menus.h">
+      <Filter>src\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\netmon.h">
+      <Filter>src\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\notifications.h">
+      <Filter>src\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\options\options.h">
+      <Filter>src\ui\options</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\options\options_blocklist.h">
+      <Filter>src\ui\options</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\options\options_frame.h">
+      <Filter>src\ui\options</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\options\options_general.h">
+      <Filter>src\ui\options</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\options\options_interface.h">
+      <Filter>src\ui\options</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\options\options_logging.h">
+      <Filter>src\ui\options</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\options\options_notifications.h">
+      <Filter>src\ui\options</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\options\options_protocols.h">
+      <Filter>src\ui\options</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\options\options_rules.h">
+      <Filter>src\ui\options</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\options\options_scroll.h">
+      <Filter>src\ui\options</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\options\options_search.h">
+      <Filter>src\ui\options</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\options\options_security.h">
+      <Filter>src\ui\options</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\options\resetall.h">
+      <Filter>src\ui\options</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\remoteguard.h">
+      <Filter>src\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\search.h">
+      <Filter>src\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\searchservice.h">
+      <Filter>src\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\session.h">
+      <Filter>src\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\shortcuts.h">
+      <Filter>src\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\tabs.h">
+      <Filter>src\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\theme\theme.h">
+      <Filter>src\ui\theme</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\theme\theme_internal.h">
+      <Filter>src\ui\theme</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\toolbar.h">
+      <Filter>src\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\tooltips.h">
+      <Filter>src\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\trial.h">
+      <Filter>src\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\trusted.h">
+      <Filter>src\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\updates.h">
+      <Filter>src\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\userrules.h">
+      <Filter>src\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\workitems.h">
+      <Filter>src\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="src\wfp\acl.h">
+      <Filter>src\wfp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\wfp\layers.h">
+      <Filter>src\wfp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\wfp\netevents.h">
+      <Filter>src\wfp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\wfp\wfp.h">
+      <Filter>src\wfp</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="src\res\resource.rc">
+      <Filter>src\res</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+</Project>

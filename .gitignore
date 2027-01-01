@@ -1,0 +1,6 @@
+target/
+/dist/
+/build/
+/x64/
+.vs/
+*.user

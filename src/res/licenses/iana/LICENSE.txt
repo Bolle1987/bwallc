@@ -1,0 +1,11 @@
+IANA Service Name and Transport Protocol Port Number Registry
+https://www.iana.org/assignments/service-names-port-numbers/
+Internet Assigned Numbers Authority (IANA)
+
+The registry is released under the Creative Commons CC0 1.0 Universal public domain dedication.
+https://www.iana.org/help/licensing-terms
+Legal code: https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+Use in bwall classic: the service names next to port numbers (src\core\portnames.c) are generated
+from the registry by scripts\portnames\generate_portnames.py, with own names and additions
+(scripts\portnames\bwall-ports.csv).

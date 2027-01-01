@@ -1,0 +1,16 @@
+FatCow Farm-Fresh Web Icons 3.9.2
+http://www.fatcow.com/free-icons
+(c) Copyright 2009-2014 FatCow Web Hosting.
+
+These icons are licensed under a Creative Commons Attribution 3.0 License.
+http://creativecommons.org/licenses/by/3.0/us/
+Legal code: https://creativecommons.org/licenses/by/3.0/us/legalcode
+
+Use in bwall classic (src\res\img in the source):
+- Except as noted below, toolbar, menu and dialog icons are unchanged 32x32 or 16x16 icons from this set.
+- Every *_grey.png is the unchanged icon of the same name from the greyscale version of the set
+  (32x32-grey or 16x16-grey), renamed. So are page_white_delete_off.png and page_white_magnify_off.png.
+- Modified for bwall classic: bell_fullscreen.png, bell_fullscreen_mute.png, bell_mute.png and
+  bell_off.png (from bell.png); log_on.png and log_off.png (from file_extension_log.png).
+- Not from this set: bwall.ico, bwall_grey.ico, update.ico, filter_on.png, filter_off.png,
+  lockdown_*.png, search_dark.png, search_light.png, edit_square.png, edit_square_off.png.
