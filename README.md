@@ -8,7 +8,13 @@
 
 [Deutsche Version ↓](#deutsch)
 
-bwall classic is the finished C edition of bwall, a firewall for Windows that blocks every connection you have not allowed.
+bwall classic is the C edition of bwall, a firewall for Windows that blocks every connection you have not allowed.
+
+> [!IMPORTANT]
+> Development of bwall classic has ended.<br>
+> The source code remains public so the developers of [simplewall](https://github.com/henrypp/simplewall) can bring any useful changes back to their C version.
+>
+> For the actively maintained edition, see [bwall](https://github.com/Bolle1987/bwall).
 
 <p align="center"><img src="docs/images/screenshot-en.png" alt="Main window of bwall classic with the list of programs" /></p>
 
@@ -19,9 +25,6 @@ bwall classic is the finished C edition of bwall, a firewall for Windows that bl
 <img src="docs/images/screenshot-alert-en.png" width="270" align="top" alt="Network alert for a blocked program" />
 <img src="docs/images/screenshot-options-en.png" width="270" align="top" alt="Options of bwall classic" />
 </p>
-
-> [!IMPORTANT]
-> bwall classic only receives fixes for important bugs. The maintained edition is [bwall](https://github.com/Bolle1987/bwall). Ask general questions about bwall classic in [bwall Discussions](https://github.com/Bolle1987/bwall/discussions). Report bugs in [bwall Issues](https://github.com/Bolle1987/bwall/issues) and security vulnerabilities [privately](SECURITY.md).
 
 ## Download
 
@@ -88,6 +91,10 @@ msbuild bwall.sln -property:Configuration=Release -property:Platform=x64
 
 The program is then at `build\release\bwallc.exe`.
 
+## Questions and bug reports
+
+Ask questions about bwall classic in [bwall Discussions](https://github.com/Bolle1987/bwall/discussions). Report bugs in [bwall Issues](https://github.com/Bolle1987/bwall/issues).
+
 ## Security
 
 Please report security issues privately as described in [SECURITY.md](SECURITY.md).
@@ -110,7 +117,13 @@ If bwall classic is useful to you, you can [say thanks](https://chris-boll.de/do
 
 <p align="center"><img src="docs/images/banner.svg" alt="bwall classic" /></p>
 
-bwall classic ist die abgeschlossene C-Ausgabe von bwall, einer Firewall für Windows, die jede nicht erlaubte Verbindung sperrt.
+bwall classic ist die C-Ausgabe von bwall, einer Firewall für Windows, die jede nicht erlaubte Verbindung sperrt.
+
+> [!IMPORTANT]
+> bwall classic wird nicht mehr weiterentwickelt.<br>
+> Der Quellcode bleibt öffentlich, damit die Entwickler von [simplewall](https://github.com/henrypp/simplewall) bei Bedarf Verbesserungen in ihre C-Version übernehmen können.
+>
+> Weiterentwickelt wird [bwall](https://github.com/Bolle1987/bwall).
 
 <p align="center"><img src="docs/images/screenshot-de.png" alt="Hauptfenster von bwall classic mit der Programmliste" /></p>
 
@@ -121,9 +134,6 @@ bwall classic ist die abgeschlossene C-Ausgabe von bwall, einer Firewall für Wi
 <img src="docs/images/screenshot-alert-de.png" width="270" align="top" alt="Netzwerkalarm für ein blockiertes Programm" />
 <img src="docs/images/screenshot-options-de.png" width="270" align="top" alt="Optionen von bwall classic" />
 </p>
-
-> [!IMPORTANT]
-> bwall classic bekommt nur noch Korrekturen für wichtige Fehler. Weiterentwickelt wird [bwall](https://github.com/Bolle1987/bwall). Allgemeine Fragen zu bwall classic können Sie in den [Discussions von bwall](https://github.com/Bolle1987/bwall/discussions) stellen. Melden Sie Fehler in den [Issues von bwall](https://github.com/Bolle1987/bwall/issues) und Sicherheitslücken [vertraulich](SECURITY.md#sicherheit).
 
 ## Download
 
@@ -189,6 +199,10 @@ msbuild bwall.sln -property:Configuration=Release -property:Platform=x64
 ```
 
 Das Programm liegt danach unter `build\release\bwallc.exe`.
+
+## Fragen und Fehler
+
+Stellen Sie Fragen zu bwall classic in den [Discussions von bwall](https://github.com/Bolle1987/bwall/discussions). Melden Sie Fehler in den [Issues von bwall](https://github.com/Bolle1987/bwall/issues).
 
 ## Sicherheit
 
